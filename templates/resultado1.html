@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Resultado Ejercicio 1</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+
+<div class="contenedor">
+
+    <h2>Resultado Ejercicio 1</h2>
+
+    <p class="resultado">Promedio: {{ promedio }}</p>
+
+    <p class="resultado">
+        Estado:
+        <span class="{% if estado == 'Aprobado' %}aprobado{% else %}reprobado{% endif %}">
+            {{ estado }}
+        </span>
+    </p>
+
+    <a href="/" class="btn">Volver al menú</a>
+
+</div>
+
+</body>
+</html>

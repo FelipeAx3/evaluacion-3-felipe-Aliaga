@@ -1,0 +1,90 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* 🔹 MENÚ PRINCIPAL SIN RECUADRO */
+.menu-principal {
+    text-align: center;
+}
+
+/* 🔹 RECUADRO SOLO PARA EJERCICIOS Y RESULTADOS */
+.contenedor {
+    background-color: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0px 0px 15px rgba(0,0,0,0.2);
+    width: 320px;
+    text-align: center;
+}
+
+/* Título */
+.titulo {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+/* Subtítulo */
+.subtitulo {
+    font-size: 14px;
+    color: gray;
+    margin-bottom: 20px;
+}
+
+/* Menú botones */
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Botones celestes */
+.btn {
+    display: block;
+    padding: 14px;
+    background-color: #7fd8e6;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #5fc6d6;
+    transform: scale(1.03);
+}
+
+/* Inputs */
+input {
+    width: 100%;
+    padding: 8px;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+/* Resultados */
+.resultado {
+    font-size: 18px;
+    margin: 10px 0;
+}
+.aprobado {
+    color: green;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.reprobado {
+    color: red;
+    font-weight: bold;
+    font-size: 20px;
+}

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ejercicio 1</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+
+<body>
+
+<div class="contenedor">
+
+    <h2>FORMULARIO DE NOTAS</h2>
+    <p class="subtitulo">Ejemplo — Ingresar notas en formato 1.0 a 7.0</p>
+
+    <form action="/resultado1" method="POST">
+
+        <p>Nota 1</p>
+        <input type="number" step="0.1" min="1" max="7" name="n1" required>
+
+        <p>Nota 2</p>
+        <input type="number" step="0.1" min="1" max="7" name="n2" required>
+
+        <p>Nota 3</p>
+        <input type="number" step="0.1" min="1" max="7" name="n3" required>
+
+        <p>Asistencia (%)</p>
+        <input type="number" min="0" max="100" name="asistencia" required>
+
+        <br>
+        <button type="submit" class="btn">Calcular</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
